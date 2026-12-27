@@ -89,6 +89,12 @@ const routes = [
     name: "ImageCompress",
     component: () => import("../views/tools/ImageCompress.vue"),
   },
+  // src/router/index.js 示例
+  {
+    path: '/tools/mermaid',
+    name: 'MermaidStudio',
+    component: () => import('../views/tools/MermaidStudio.vue')
+  },
   {
     path: "/tools/ico-converter",
     name: "IcoConverter",
