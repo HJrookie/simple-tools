@@ -89,6 +89,12 @@ const routes = [
     name: "ImageCompress",
     component: () => import("../views/tools/ImageCompress.vue"),
   },
+  {
+  path: '/tools/cmd-formatter',
+  name: 'CommandFormatter',
+  component: () => import('../views/tools/BlackHelper.vue'),
+  meta: { title: 'Shell 命令格式修复' }
+},
   // src/router/index.js 示例
   {
     path: '/tools/mermaid',

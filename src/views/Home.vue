@@ -163,6 +163,13 @@ export default {
           category: "ops",
         },
         {
+          title: "cmd",
+          description: "cmd去除空格",
+          to: "/tools/cmd-formatter",
+          icon: FileTextOutlined,
+          category: "ops",
+        },
+        {
           title: "智能日志分析器",
           description: "上传并分析日志文件，根据上下文规则智能过滤和高亮关键信息。",
           to: "/tools/log-analyzer",
